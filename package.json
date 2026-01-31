@@ -1,0 +1,32 @@
+{
+  "name": "wsb-sentiment-trader",
+  "version": "0.1.0",
+  "description": "Reddit sentiment analysis paper trading bot",
+  "main": "index.js",
+  "bin": {
+    "wsb-trader": "./index.js"
+  },
+  "scripts": {
+    "start": "node index.js",
+    "test": "node test/test.js"
+  },
+  "keywords": [
+    "trading",
+    "sentiment",
+    "reddit",
+    "wallstreetbets",
+    "paper-trading",
+    "bot",
+    "algorithmic-trading"
+  ],
+  "author": "Zoox",
+  "license": "MIT",
+  "dependencies": {},
+  "engines": {
+    "node": ">=16.0.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/coupclawbot/trading-bot"
+  }
+}
